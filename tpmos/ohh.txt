@@ -1,0 +1,33 @@
+I don't have write permissions to that repository. However, I can provide you with complete, copy-paste-ready blueprints for both versions. Here they are formatted for you to save directly:Now creating the GL version:Perfect. I've created both blueprints for you. Here's what you now have:
+
+## **oh-ascii.md** — Complete ASCII Theater Blueprint
+- Manager orchestrator with full lifecycle documentation
+- 3 core Ops (entity_move, terrain_query, get_piece_methods) with C implementations
+- CHTPM layout with button-driven interaction
+- 7 critical standards (pulse throttle, marker discipline, path resolution)
+- Full PDL definitions for Player, Terrain, HUD Pieces
+- Testing protocol and common pitfalls
+
+## **oh-gl.md** — Complete GL Theater Blueprint  
+- **Key difference:** Camera as a sovereign Piece (`pieces/camera/state.txt`)
+- GL Manager that syncs camera follow logic
+- **Independent GL Renderer daemon** (separate process)
+- Renderer is read-only; Manager owns all writes
+- Process topology showing 12-step input pipeline
+- Move Camera Op for camera control
+- Comparison matrix showing ASCII vs GL
+- All TPMOS principles preserved
+
+### **Unifying Principle:**
+Both theaters use the **same Piece state, same Ops ecosystem**. The difference is purely **rendering backend**:
+- ASCII: CHTPM Parser renders text
+- GL: Standalone Renderer daemon renders 3D
+
+### **Critical TPMOS Rules Both Enforce:**
+1. ✅ **Single writer** — Manager owns all Piece writes
+2. ✅ **Marker discipline** — Pulse `frame_changed.txt`, never dirty flags
+3. ✅ **No shared headers** — Each binary self-contained
+4. ✅ **Runtime path resolution** — Never hardcode
+5. ✅ **Thin Manager** — Ops do the muscle work
+
+You're ready to start building. The blueprints show exact C code, file layouts, and the 12-step input pipeline for both theaters.
